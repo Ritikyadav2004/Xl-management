@@ -1,16 +1,57 @@
-# React + Vite
+# VitalMove Physiotherapy
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive frontend website for a physiotherapy and rehabilitation center, built with **React**, **Vite**, **Tailwind CSS**, and **React Router DOM**.
 
-Currently, two official plugins are available:
+## Pages
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Home (`/`)** — Hero section, treatment services, clinic introduction, 3-step recovery journey, FAQ accordion, and appointment call-to-action.
+- **About Us (`/about`)** — Clinic story, mission and philosophy, patient-centred approach, core values, and placeholder team profiles.
+- **Contact Us (`/contact`)** — Clinic details (placeholder data) and a demo-only appointment enquiry form with client-side validation.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js (Vite)
+- Tailwind CSS v4
+- React Router DOM
+- Lucide React (icons)
+- Google Fonts (Manrope & Inter)
 
-## Expanding the Oxlint configuration
+## Folder Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+src/
+├── components/
+│   ├── common/      # Navbar, Footer, Logo, Button, Container, SectionHeading
+│   └── home/        # Hero, Services, ClinicIntro, RecoveryJourney, FAQ, AppointmentCTA
+├── data/
+│   └── clinicData.js
+├── pages/
+│   ├── Home.jsx
+│   ├── About.jsx
+│   └── Contact.jsx
+├── App.jsx
+├── index.css
+└── main.jsx
+```
+
+## Run Locally
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Notes
+
+- This is a **frontend-only** project. The contact form validates input in the browser and shows a demo confirmation message without booking a real appointment.
+- Clinic contact details and team profiles in `src/data/clinicData.js` are placeholders and should be replaced before real-world use.
