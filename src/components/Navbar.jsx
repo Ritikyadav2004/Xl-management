@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Menu, X } from "lucide-react";
-import { clinicInfo } from "./data/clinicData";
+import { clinicInfo } from "../data/clinicData";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
