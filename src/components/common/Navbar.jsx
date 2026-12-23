@@ -34,7 +34,7 @@ function Navbar() {
             aria-label="VitalMove Physiotherapy Home"
             className="inline-flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           >
-            <Logo className="h-11 w-auto sm:h-12" />
+            <Logo className="h-14 w-auto sm:h-16" />
           </Link>
 
           {/* Desktop Navigation */}
