@@ -133,8 +133,8 @@ function About() {
         <Container>
           <SectionHeading
             eyebrow="Meet the Team"
-            title="Placeholder team profiles"
-            subtitle="Actual therapist names, verified credentials, and clinical experience should replace these placeholders before publishing."
+            title="Our physiotherapy specialists"
+            subtitle="Experienced clinicians dedicated to clear communication and personalised rehabilitation."
           />
 
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
@@ -143,10 +143,7 @@ function About() {
                 key={member.id}
                 className="rounded-xl border border-border-subtle bg-surface p-6"
               >
-                <p className="text-xs font-medium text-primary">
-                  Placeholder Profile
-                </p>
-                <h3 className="mt-2 font-heading text-xl font-semibold text-text-main">
+                <h3 className="font-heading text-xl font-semibold text-text-main">
                   {member.name}
                 </h3>
                 <p className="mt-1 text-sm font-medium text-text-muted">

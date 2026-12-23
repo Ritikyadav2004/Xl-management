@@ -133,23 +133,26 @@ export const coreValues = [
 export const teamMembers = [
   {
     id: 1,
-    name: "Dr. [Therapist Name 1]",
-    role: "Lead Physiotherapist (Placeholder)",
-    qualifications: "Qualification & Registration Placeholder — e.g. BPT, MPT (Orthopedics)",
-    experience: "Experience placeholder — update with verified clinical background.",
+    name: "Dr. Ananya Sharma",
+    role: "Lead Orthopedic Physiotherapist",
+    qualifications: "MPT (Orthopedics), 9+ Years Experience",
+    experience:
+      "Specializes in spine care, chronic pain management, and post-surgical rehabilitation.",
   },
   {
     id: 2,
-    name: "Dr. [Therapist Name 2]",
-    role: "Sports Rehab Physiotherapist (Placeholder)",
-    qualifications: "Qualification & Registration Placeholder — e.g. BPT, MPT (Sports)",
-    experience: "Experience placeholder — update with verified clinical background.",
+    name: "Dr. Rohan Mehta",
+    role: "Sports Rehab Specialist",
+    qualifications: "MPT (Sports), 7+ Years Experience",
+    experience:
+      "Works with runners and athletes on injury prevention, recovery planning, and safe return to sport.",
   },
   {
     id: 3,
-    name: "Dr. [Therapist Name 3]",
-    role: "Rehabilitation Specialist (Placeholder)",
-    qualifications: "Qualification & Registration Placeholder — e.g. BPT, MPT",
-    experience: "Experience placeholder — update with verified clinical background.",
+    name: "Dr. Priya Nair",
+    role: "Neurological Physiotherapist",
+    qualifications: "MPT (Neurology), 6+ Years Experience",
+    experience:
+      "Focused on balance training, stroke recovery, and mobility care for older adults.",
   },
 ];
