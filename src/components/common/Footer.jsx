@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import Container from "./Container";
+import Logo from "./Logo";
 import { clinicInfo } from "../../data/clinicData";
 
 function Footer() {
@@ -11,9 +12,10 @@ function Footer() {
           <div className="lg:col-span-1">
             <Link
               to="/"
-              className="font-heading text-lg font-bold text-text-main"
+              aria-label="VitalMove Physiotherapy Home"
+              className="inline-flex items-center"
             >
-              {clinicInfo.name}
+              <Logo className="h-11 w-auto" />
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-text-muted">
               {clinicInfo.tagline}

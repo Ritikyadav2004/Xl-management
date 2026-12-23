@@ -3,7 +3,7 @@ import { NavLink, Link } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import Container from "./Container";
 import Button from "./Button";
-import { clinicInfo } from "../../data/clinicData";
+import Logo from "./Logo";
 
 const navItems = [
   { label: "Home", to: "/" },
@@ -31,9 +31,10 @@ function Navbar() {
           <Link
             to="/"
             onClick={closeMenu}
-            className="font-heading text-lg font-bold text-text-main focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:text-xl"
+            aria-label="VitalMove Physiotherapy Home"
+            className="inline-flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           >
-            {clinicInfo.name}
+            <Logo className="h-11 w-auto sm:h-12" />
           </Link>
 
           {/* Desktop Navigation */}
